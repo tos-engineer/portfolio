@@ -218,23 +218,31 @@ li {
 
 #profile-casual{
     opacity: 1;
-    max-height: 100px;
+    max-height: 200px;
     overflow: hidden;
-    transition : opacity 0.3s, max-height 0.3s;
+    transition : opacity 0.4s ease, max-height 0.4s ease;
 }
 
 #profile-casual.hidden{
     opacity: 0;
     max-height: 0;
+    pointer-events: none;
 }
 #profile-detail{
+    opacity: 1;
+    max-height: 300px;
+    overflow: hidden;
+    transition: opacity 0.4s ease, max-height 0.4s ease;
+}
+
+#profile-detail.hidden{
     opacity: 0;
     max-height: 0;
-    overflow: hidden;
-    transition: opacity 0.3s, max-height 0.3s;
+    pointer-events: none;
 }
+
 #profile-casual.hidden,
-#profile-detail.hidden{
+#profile-detail.hidden {
     display: block !important;
 }
 
